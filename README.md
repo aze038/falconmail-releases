@@ -1,0 +1,2 @@
+# falconmail-releases
+FalconMail releases
